@@ -11,7 +11,7 @@
   "dependencies": {
     "gsap": "^3.13.0",
     "lottie-react": "^2.4.1",
-    "next": "16.0.3",
+    "next": "16.4.5",
     "react": "19.2.0",
     "react-dom": "19.2.0"
   },
